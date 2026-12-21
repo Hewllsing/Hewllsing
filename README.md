@@ -1,111 +1,131 @@
-### Hi there, welcome to my world! 💻🌎
-<h1 align="center">I'm Leonardo Souza</h1>
-
-<p align="center">
-  Back-End Developer focused on C#, ASP.NET Core, Python and SQL.<br>
-</p>
-
-<p align="center">
-  Passionate about building web applications, REST APIs and management systems.
-</p>
-
----
-
-## 🚀 Tech Stack
-
-### Back-End
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,cs,dotnet,py,flask,java,nodejs" />
-</p>
-
-### Front-End
-<p>
-  <img src="https://skillicons.dev/icons?i=js,react,vue,html,css,bootstrap" />
-</p>
-
-### Database
-<!--
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
--->
-<p>
-  <img align="center" alt="SQL Server" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg">
-  <img align="center" alt="MySQL" height="50" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-</p>
-
-
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,linux,postman,wordpress,vscode,visualstudio,idea,powershell,ai" />
-</p>
-
----
-
-## 📌 Featured Projects
-
-### 🧔 Valhalla - Barber Scheduling System
-ASP.NET Core MVC application with Identity authentication, scheduling system and FullCalendar integration.
-
-### 🐾 Veterinary Clinic System
-Flask + MySQL application with authentication, CRUD operations and role management.
-
-### 🎵 JavaFX MP3 Player
-Desktop music player built with JavaFX and Maven.
-
-### ⚙️ Instron Bridge API
-Integration API developed to communicate with Bluehill/Instron systems using C# and REST endpoints.
-
----
-
-## 📊 GitHub Stats
-<!--
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Hewllsing&show_icons=true&theme=tokyonight"/>
-  
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hewllsing&layout=compact&theme=tokyonight"/>
-</div>
--->
-
-<div align="center">
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hewllsing&theme=tokyonight"/>
+<h2>
+  Hi there, I'm Leonardo Souza! 👋
+</h2>
+<p>
+  Software Engineer | Full-Stack Developer
   <br/>
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hewllsing&theme=tokyonight"/>
-  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hewllsing&theme=tokyonight"/>
-</div>
-
----
-
-## 📫 Contact
-
-<div align="center"> 
-  <a href="https://www.linkedin.com/in/Ldosouza" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  JavaScript • Vue.js • Node.js • Express • SQL & MariaDB
+  <br/>
+  I build end-to-end web applications, with a special passion for Front-End development and user experience.
+</p>
+  <a href="https://www.linkedin.com/in/Ldosouza">
+    <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-
+  <a href="https://hewllsing.github.io/Portfolio_VueJs/">
+    <img src="https://img.shields.io/badge/Portfolio-171321?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="mailto:leonardo23s.pt@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  
-  <a href="https://instagram.com/the_yousek" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
+    <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
----
+<h3> 
+  👨‍💻 About Me
+</h3>
+<p>
+  I'm a Full-Stack JavaScript Developer experienced in creating and maintaining web applications, from responsive interfaces and reusable components to REST APIs and relational databases.
+</p>
+<p>
+  I currently contribute to real-world projects at Navarra, working with Vue.js, Node.js, Express and MariaDB. My experience includes UI development, business logic, authentication, permissions, data validation, API integration, and application deployment.
+</p>
+<p>
+  I started out in freelance Front-End development, working with JavaScript, HTML, CSS and WordPress. Today, I especially enjoy building intuitive, modern interfaces while understanding how the entire application works behind the scenes.
+</p>
+<p>
+  I'm continuously learning and improving my skills in software architecture, clean code, testing and AI-assisted development.
+</p>
+<h3>
+  🚀 Tech Stack 
+</h3>
+<h4>
+  💜 Main Stack 
+</h4>
+<p>
+  <img src="https://skillicons.dev/icons?i=js,vue,vite,nodejs,express,html,css&theme=dark" alt="JavaScript, Vue.js, Vite, Node.js, Express, HTML, CSS" />
+</p>
+<h4>
+  🗄️ Databases
+</h4>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mariadb/mariadb-original.svg" alt="MariaDB" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="48" height="48" />
+</p>
+<h4>
+  🛠️ Tools & Platforms
+</h4>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode&theme=dark" alt="Git, GitHub, Linux, Postman, VS Code" />
+</p>
+<h4>
+  📚 Additional Knowledge
+</h4>
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,flask,java,cpp,react,wordpress&theme=dark" alt="C#, .NET, Python, Flask, Java, C++, React, WordPress" />
+</p>Technologies explored through academic projects, earlier work and continued learning.
+<br/>
 
-## 🐍 Contribution Snake
+<h3>
+  💼 Professional Experience
+  Full-Stack Development | Navarra
+</h3>
 
+<h4>🌍 Community &amp; Social Impact Platform</h4>
+<ul>
+  <li>Development and maintenance of a Full-Stack web application using Vue 3, Node.js and Express.</li>
+  <li>Implementation of interactive dashboards, advanced filtering, pagination and CSV exports.</li>
+  <li>REST API development, data validation and integration with relational databases.</li>
+  <li>Authentication workflows, user management and email verification processes.</li>
+</ul>
+
+<h4>🚗 Mobility &amp; Carpooling Platform</h4>
+<ul>
+  <li>Development of features for an employee mobility and carpooling application.</li>
+  <li>Implementation of group management, ride confirmation workflows and participation tracking.</li>
+  <li>Improvements to business rules, user validation and application security.</li>
+  <li>Front-End development, Back-End integration and database maintenance.</li>
+</ul>
+
+<h4>🔐 Authentication &amp; Access Management System</h4>
+<ul>
+  <li>Development of a modular application architecture using Vue.js and Node.js.</li>
+  <li>Implementation and planning of user, group and permission management.</li>
+  <li>Role-based access control (RBAC), dynamic menus and granular permissions.</li>
+  <li>Email-based authentication workflows and secure access management.</li>
+</ul>
+
+<h4>⚙️ Deployment &amp; Infrastructure</h4>
+<ul>
+  <li>Deployment and maintenance of Full-Stack applications on Linux servers.</li>
+  <li>Configuration of Node.js services, PM2 and web hosting environments.</li>
+  <li>MariaDB database management, migrations and backups.</li>
+  <li>Troubleshooting, API testing and production issue resolution.</li>
+</ul>
+
+<p>
+  <em>Professional projects are described at a high level to respect company confidentiality.</em>
+</p>
+
+<h4>
+  📊 GitHub Stats
+</h4>
+
+<div align="center">
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hewllsing&theme=dracula" alt="GitHub profile summary" />
+  <br />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hewllsing&theme=dracula" alt="GitHub statistics" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hewllsing&theme=dracula" alt="GitHub repository languages" />
+</div>
+<h4>
+  🐍 Contribution Snake  
+</h4>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hewllsing/Hewllsing/output/github-contribution-grid-snake-dark.svg">
-
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hewllsing/Hewllsing/output/github-contribution-grid-snake.svg">
-
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Hewllsing/Hewllsing/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hewllsing/Hewllsing/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hewllsing/Hewllsing/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Hewllsing/Hewllsing/output/github-contribution-grid-snake.svg" />
 </picture>
 
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Hewllsing&color=blue" alt="Profile views" />
-</p>
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Hewllsing&color=7C3AED&style=flat-square" alt="Profile views" />
+</div>
