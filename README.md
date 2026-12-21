@@ -112,7 +112,7 @@
 </h4>
 
 <div align="center">
-  <img width="60%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hewllsing&theme=dracula" alt="GitHub profile summary" />
+  <img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Hewllsing&theme=dracula" alt="GitHub profile summary" />
   <br />
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Hewllsing&theme=dracula" alt="GitHub statistics" />
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Hewllsing&theme=dracula" alt="GitHub repository languages" />
